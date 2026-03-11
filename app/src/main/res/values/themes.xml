@@ -1,0 +1,15 @@
+﻿<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.AMS" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/ams_background</item>
+        <item name="android:navigationBarColor">@color/ams_background</item>
+    </style>
+
+    <style name="Theme.AMS.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/ams_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ams_logo</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/ams_background</item>
+        <item name="postSplashScreenTheme">@style/Theme.AMS</item>
+    </style>
+
+</resources>

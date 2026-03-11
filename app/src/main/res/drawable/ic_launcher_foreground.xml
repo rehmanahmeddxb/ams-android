@@ -1,0 +1,25 @@
+﻿<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- A -->
+    <path android:fillColor="@color/ams_blue" android:pathData="M14,22 H22 V86 H14 Z" />
+    <path android:fillColor="@color/ams_blue" android:pathData="M34,22 H42 V86 H34 Z" />
+    <path android:fillColor="@color/ams_blue" android:pathData="M22,22 H34 V30 H22 Z" />
+    <path android:fillColor="@color/ams_blue" android:pathData="M22,50 H34 V58 H22 Z" />
+
+    <!-- M -->
+    <path android:fillColor="@color/ams_green" android:pathData="M48,22 H56 V86 H48 Z" />
+    <path android:fillColor="@color/ams_green" android:pathData="M68,22 H76 V86 H68 Z" />
+    <path android:fillColor="@color/ams_green" android:pathData="M56,30 H62 V50 H56 Z" />
+    <path android:fillColor="@color/ams_green" android:pathData="M62,30 H68 V50 H62 Z" />
+
+    <!-- S -->
+    <path android:fillColor="@color/ams_orange" android:pathData="M80,22 H94 V30 H80 Z" />
+    <path android:fillColor="@color/ams_orange" android:pathData="M80,30 H86 V50 H80 Z" />
+    <path android:fillColor="@color/ams_orange" android:pathData="M80,50 H94 V58 H80 Z" />
+    <path android:fillColor="@color/ams_orange" android:pathData="M88,58 H94 V78 H88 Z" />
+    <path android:fillColor="@color/ams_orange" android:pathData="M80,78 H94 V86 H80 Z" />
+</vector>

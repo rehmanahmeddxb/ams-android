@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AMS</title>
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0B0F1A;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .card {
+      text-align: center;
+      padding: 24px;
+      width: 90%;
+      max-width: 360px;
+      border: 1px solid #1E2537;
+      border-radius: 16px;
+      background: #11172A;
+    }
+    .logo {
+      font-size: 40px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+    .logo span:nth-child(1) { color: #1565C0; }
+    .logo span:nth-child(2) { color: #2E7D32; }
+    .logo span:nth-child(3) { color: #EF6C00; }
+    .title {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      font-size: 14px;
+      opacity: 0.8;
+      margin-bottom: 20px;
+    }
+    button {
+      background: #1565C0;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 18px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo"><span>A</span><span>M</span><span>S</span></div>
+    <div class="title">No internet connection</div>
+    <div class="subtitle">Please check your connection and try again.</div>
+    <button onclick="Android.retry()">Retry</button>
+  </div>
+</body>
+</html>
